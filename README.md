@@ -1,4 +1,4 @@
-# 📌 Project Title
+# 📌 Register APP
 
 React & Next.js CRUD App with LocalStorage
 
