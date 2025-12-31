@@ -1,37 +1,92 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 📌 Project Title
 
-## Getting Started
+React & Next.js CRUD App with LocalStorage
 
-First, run the development server:
+---
+
+## 🚀 Description
+
+This project is a simple and practical CRUD (Create, Read, Update, Delete) application built using **React**, **Next.js**, and **TailwindCSS**. It leverages **custom hooks** to manage logic and performs full CRUD operations while persisting data in **localStorage**.
+
+The primary purpose of this project is to demonstrate:
+
+- Component development with React
+- Page routing with Next.js
+- Using TailwindCSS for styling
+- Managing reusable logic with custom hooks
+- Saving and retrieving data from localStorage
+
+This project was developed while following the course:  
+👉 https://www.udemy.com/course/react-redux-pt/
+
+---
+
+## 🧠 Technologies Used
+
+This application was built with:
+
+| Technology       | Purpose                       |
+| ---------------- | ----------------------------- |
+| **React**        | UI Library                    |
+| **Next.js**      | React framework with routing  |
+| **Custom Hooks** | Logic reuse across components |
+| **TailwindCSS**  | Utility-first CSS framework   |
+| **localStorage** | Data persistence              |
+
+---
+
+## 📦 Features
+
+✔ Create new items  
+✔ View list of stored items  
+✔ Edit existing items  
+✔ Delete items  
+✔ Persistent data using localStorage
+
+---
+
+## ▶️ Run the App
+
+Start the development server:
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open in browser:
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```
+http://localhost:3000
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+---
 
-## Learn More
+## ⚙️ How It Works
 
-To learn more about Next.js, take a look at the following resources:
+This app uses custom hooks that abstract the logic for:
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+- Adding items to localStorage
+- Retrieving items
+- Updating items
+- Deleting items
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+Each component interacts with these hooks to keep the UI and localStorage in sync.
 
-## Deploy on Vercel
+---
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## 🎨 Styling
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
-# RegisterApp
+All styling was implemented using **TailwindCSS** — enabling utility-first design with responsive and clean UI.
+
+---
+
+## 🤝 Credits
+
+This project was built following the Udemy course:
+➡️ https://www.udemy.com/course/react-redux-pt/
+
+---
+
+### ⭐ Thanks for checking it out!
+
+Feel free to reach out if you have questions or suggestions.
